@@ -1,0 +1,806 @@
+[
+  {
+    "id": "bill_1779855014057_yht6",
+    "merchant": "Hindustan pipe company",
+    "date": "2026-02-22",
+    "totalAmount": 424889,
+    "currency": "₹",
+    "tax": 0,
+    "description": "Bulk purchase of various sizes of SWR grey pipes, casing blue pipes, ribbed filters, column pipes, transparent garden pipes, suction pipes, plain tees, and plain bends.",
+    "items": [
+      {
+        "name": "110 MM SWR (S/S) Grey Pipe (10 FT)",
+        "quantity": 200,
+        "rate": 343,
+        "discount": 0,
+        "totalPrice": 68600
+      },
+      {
+        "name": "90 MM SWR (S/S) Grey Pipe (10 FT)",
+        "quantity": 100,
+        "rate": 245,
+        "discount": 0,
+        "totalPrice": 24500
+      },
+      {
+        "name": "4 Inch Casing Blue Pipe (3 MTR)",
+        "quantity": 100,
+        "rate": 784,
+        "discount": 0,
+        "totalPrice": 78400
+      },
+      {
+        "name": "2 Inch Casing Blue Pipe (3 MTR)",
+        "quantity": 100,
+        "rate": 304,
+        "discount": 0,
+        "totalPrice": 30400
+      },
+      {
+        "name": "2 Inch Ribbed Filter (3 MTR)",
+        "quantity": 50,
+        "rate": 495,
+        "discount": 0,
+        "totalPrice": 24750
+      },
+      {
+        "name": "4 Inch Ribbed Filter (3 MTR)",
+        "quantity": 50,
+        "rate": 1050,
+        "discount": 0,
+        "totalPrice": 52500
+      },
+      {
+        "name": "1 1/2 Inch Heavy Duty Column Pipe (3 MTR)",
+        "quantity": 20,
+        "rate": 343,
+        "discount": 0,
+        "totalPrice": 6860
+      },
+      {
+        "name": "3/4 Inch Transparent Garden Pipe",
+        "quantity": 500,
+        "rate": 94,
+        "discount": 0,
+        "totalPrice": 47000
+      },
+      {
+        "name": "1 Inch Suction Pipe (100 FT)",
+        "quantity": 50,
+        "rate": 845,
+        "discount": 0,
+        "totalPrice": 42250
+      },
+      {
+        "name": "1 1/4 Inch Suction Pipe (100 FT)",
+        "quantity": 25,
+        "rate": 1105,
+        "discount": 0,
+        "totalPrice": 27625
+      },
+      {
+        "name": "110 MM Plain Tee",
+        "quantity": 30,
+        "rate": 65,
+        "discount": 0,
+        "totalPrice": 1950
+      },
+      {
+        "name": "110 MM Plain Bend",
+        "quantity": 48,
+        "rate": 83,
+        "discount": 0,
+        "totalPrice": 3984
+      },
+      {
+        "name": "1 1/2 Inch Casing Blue Pipe (3 MTR)",
+        "quantity": 50,
+        "rate": 225,
+        "discount": 0,
+        "totalPrice": 11250
+      },
+      {
+        "name": "1 1/2 Inch Ribbed Filter (2 MTR)",
+        "quantity": 20,
+        "rate": 241,
+        "discount": 0,
+        "totalPrice": 4820
+      }
+    ],
+    "scannedAt": "2026-05-27T04:10:14.057Z",
+    "fingerprint": "hindustanpipecompany_2026-02-22_424889.00",
+    "isDuplicate": false,
+    "imagePath": "/api/bills/image/bill_1779855014057_yht6"
+  },
+  {
+    "id": "bill_1779842045684_25gc",
+    "merchant": "Hindustan pipe company",
+    "date": "2026-04-15",
+    "totalAmount": 403750,
+    "currency": "₹",
+    "tax": 0,
+    "description": "Purchase of various casing orange pipes, ribbed filters, and section pipes of different sizes and lengths",
+    "items": [
+      {
+        "name": "2\" Casing Orange Pipe (3 Mtr, 3.100 Kg)",
+        "quantity": 100,
+        "rate": 341,
+        "discount": 0,
+        "totalPrice": 34100
+      },
+      {
+        "name": "1 1/2\" Casing Orange Pipe (3 Mtr, 2.250 Kg)",
+        "quantity": 1000,
+        "rate": 247.5,
+        "discount": 0,
+        "totalPrice": 247500
+      },
+      {
+        "name": "1 1/2\" Ribbed Filter (2 Mtr, 1.900 Kg)",
+        "quantity": 200,
+        "rate": 257,
+        "discount": 0,
+        "totalPrice": 51400
+      },
+      {
+        "name": "1\" Section Pipe (4.900 Kg)",
+        "quantity": 50,
+        "rate": 795,
+        "discount": 0,
+        "totalPrice": 39750
+      },
+      {
+        "name": "1.25\" Section Pipe (7.600 Kg)",
+        "quantity": 25,
+        "rate": 1240,
+        "discount": 0,
+        "totalPrice": 31000
+      }
+    ],
+    "scannedAt": "2026-05-27T00:34:05.685Z",
+    "fingerprint": "ranjandabang_2026-04-15_403750.00",
+    "isDuplicate": false,
+    "imagePath": "/api/bills/image/bill_1779842045684_25gc"
+  },
+  {
+    "id": "bill_1779842647503_o6j4",
+    "merchant": "shahu hardware narsanda",
+    "date": "2026-05-26",
+    "totalAmount": 32338.19,
+    "currency": "₹",
+    "tax": 0,
+    "description": "Purchase of various construction, plumbing, and hardware supplies including Dabang Kati, covers, zinc nuts, M-Seals, washers, cutting blades, screws, solvents, and bolts.",
+    "items": [
+      {
+        "name": "DK2 Dabang Kati 2\" [Bag]",
+        "quantity": 1,
+        "rate": 1725,
+        "discount": 0,
+        "totalPrice": 1725
+      },
+      {
+        "name": "DK2.5 Dabang Kati 2.5\" [Bag]",
+        "quantity": 1,
+        "rate": 1725,
+        "discount": 0,
+        "totalPrice": 1725
+      },
+      {
+        "name": "HCD2 Cover 2kg Dabang [Piece]",
+        "quantity": 5,
+        "rate": 200,
+        "discount": 55,
+        "totalPrice": 945
+      },
+      {
+        "name": "HCD2.5 Cover 2.5kg Dabang [Piece]",
+        "quantity": 5,
+        "rate": 250,
+        "discount": 68.75,
+        "totalPrice": 1181.25
+      },
+      {
+        "name": "BOZ4 Zinc 4 Sut 3\" [kg]",
+        "quantity": 4,
+        "rate": 115,
+        "discount": 32.2,
+        "totalPrice": 427.8
+      },
+      {
+        "name": "NUZ4 Zinc Nut 4 Sut [kg]",
+        "quantity": 2,
+        "rate": 118,
+        "discount": 16.52,
+        "totalPrice": 219.48
+      },
+      {
+        "name": "Plumber M-Seal 20g [50 Pieces]",
+        "quantity": 1,
+        "rate": 430,
+        "discount": 0,
+        "totalPrice": 430
+      },
+      {
+        "name": "Plumber M-Seal 40g [20 Pieces]",
+        "quantity": 1,
+        "rate": 344,
+        "discount": 0,
+        "totalPrice": 344
+      },
+      {
+        "name": "Plumber Thread [Dozen]",
+        "quantity": 3,
+        "rate": 26,
+        "discount": 0,
+        "totalPrice": 78
+      },
+      {
+        "name": "Raju Super Leather [Dozen]",
+        "quantity": 4,
+        "rate": 430,
+        "discount": 0,
+        "totalPrice": 1720
+      },
+      {
+        "name": "PL Dabaang Leather Mota [Dozen]",
+        "quantity": 4,
+        "rate": 300,
+        "discount": 0,
+        "totalPrice": 1200
+      },
+      {
+        "name": "Father Bet Light 90g [Dozen]",
+        "quantity": 2,
+        "rate": 185,
+        "discount": 0,
+        "totalPrice": 370
+      },
+      {
+        "name": "Dabaang Washer SNGR [Dozen]",
+        "quantity": 6,
+        "rate": 217,
+        "discount": 65.1,
+        "totalPrice": 1236.9
+      },
+      {
+        "name": "Dabang Washer Ujla No. 6 [Dozen]",
+        "quantity": 5,
+        "rate": 200,
+        "discount": 50,
+        "totalPrice": 950
+      },
+      {
+        "name": "Sethi Washer No. 6 [Dozen]",
+        "quantity": 5,
+        "rate": 72,
+        "discount": 0,
+        "totalPrice": 360
+      },
+      {
+        "name": "Rhino Cutting Blade Red [50 Pieces]",
+        "quantity": 1,
+        "rate": 450,
+        "discount": 0,
+        "totalPrice": 450
+      },
+      {
+        "name": "BOZ3 Zinc 3 Sut 2\" [kg]",
+        "quantity": 6,
+        "rate": 115,
+        "discount": 48.3,
+        "totalPrice": 641.7
+      },
+      {
+        "name": "Clip Button Flex Pin [10 Packets]",
+        "quantity": 1,
+        "rate": 180,
+        "discount": 0,
+        "totalPrice": 180
+      },
+      {
+        "name": "NADL Rolex L.B. Dabang [10 Pieces]",
+        "quantity": 5,
+        "rate": 350,
+        "discount": 140,
+        "totalPrice": 1610
+      },
+      {
+        "name": "NADS Rolex S.B. Dabang [12 Pieces]",
+        "quantity": 5,
+        "rate": 380,
+        "discount": 152,
+        "totalPrice": 1748
+      },
+      {
+        "name": "M-Seal Phataphat 20g [65 Pieces]",
+        "quantity": 2,
+        "rate": 552,
+        "discount": 0,
+        "totalPrice": 1104
+      },
+      {
+        "name": "BOZ2.5 Zinc 2.5 Sut 1\" [kg]",
+        "quantity": 2,
+        "rate": 123,
+        "discount": 17.22,
+        "totalPrice": 228.78
+      },
+      {
+        "name": "BOZ2.5 Zinc 2.5 Sut 1.5\" [kg]",
+        "quantity": 2,
+        "rate": 123,
+        "discount": 17.22,
+        "totalPrice": 228.78
+      },
+      {
+        "name": "DT Dabang Thinner 800ml [25 Pieces]",
+        "quantity": 1,
+        "rate": 2150,
+        "discount": 0,
+        "totalPrice": 2150
+      },
+      {
+        "name": "DDS Screw SS 20x5 [6 Packets]",
+        "quantity": 5,
+        "rate": 487,
+        "discount": 121.75,
+        "totalPrice": 2313.25
+      },
+      {
+        "name": "DDS Screw SS 35x8 [6 Packets]",
+        "quantity": 5,
+        "rate": 615,
+        "discount": 153.75,
+        "totalPrice": 2921.25
+      },
+      {
+        "name": "Manish 50mm [5 Pieces]",
+        "quantity": 4,
+        "rate": 217,
+        "discount": 26.04,
+        "totalPrice": 841.96
+      },
+      {
+        "name": "Manish 40mm [5 Pieces]",
+        "quantity": 4,
+        "rate": 158,
+        "discount": 18.96,
+        "totalPrice": 613.04
+      },
+      {
+        "name": "Hunter 25mm [12 Pieces]",
+        "quantity": 2,
+        "rate": 168,
+        "discount": 0,
+        "totalPrice": 336
+      },
+      {
+        "name": "KT Kala 20 Rapper Wala",
+        "quantity": 1,
+        "rate": 1750,
+        "discount": 0,
+        "totalPrice": 1750
+      },
+      {
+        "name": "PVC Solvent 15ml [25 Pieces]",
+        "quantity": 2,
+        "rate": 309,
+        "discount": 0,
+        "totalPrice": 618
+      },
+      {
+        "name": "UPVC Solvent 20ml [25 Pieces]",
+        "quantity": 2,
+        "rate": 475,
+        "discount": 0,
+        "totalPrice": 950
+      },
+      {
+        "name": "Chrome Handle Bolt 2\" [Packet]",
+        "quantity": 4,
+        "rate": 195,
+        "discount": 39,
+        "totalPrice": 741
+      }
+    ],
+    "scannedAt": "2026-05-27T00:44:07.504Z",
+    "fingerprint": "shahuhardwarenarsanda_2026-05-26_32338.19",
+    "isDuplicate": false,
+    "imagePath": "/api/bills/image/bill_1779842647503_o6j4"
+  },
+  {
+    "id": "bill_1779858458462_ltuu",
+    "merchant": "shahu hardware narsanda",
+    "date": "2026-05-14",
+    "totalAmount": 6616.55,
+    "currency": "₹",
+    "tax": 0,
+    "description": "Purchase of various hardware tools, ghamela, pipes, joints, and PVC solvents from Akash Hardware.",
+    "items": [
+      {
+        "name": "Shivam Loose 1.5x13 KG",
+        "quantity": 5,
+        "rate": 72,
+        "discount": 0,
+        "totalPrice": 360
+      },
+      {
+        "name": "DGG Ghamela Dabang 18\" KG",
+        "quantity": 9.335,
+        "rate": 119,
+        "discount": 0,
+        "totalPrice": 1110.87
+      },
+      {
+        "name": "DN1 Dabang Nipple 1x6 PC",
+        "quantity": 6,
+        "rate": 31,
+        "discount": 0,
+        "totalPrice": 186
+      },
+      {
+        "name": "DN1 Dabang Nipple 1x4 PC",
+        "quantity": 6,
+        "rate": 21.5,
+        "discount": 0,
+        "totalPrice": 129
+      },
+      {
+        "name": "DN1.5 Dabang Nipple 1.5x6 PC",
+        "quantity": 5,
+        "rate": 103.62,
+        "discount": 212.42,
+        "totalPrice": 305.68
+      },
+      {
+        "name": "DK2 Dabang Kati 2\" BAG",
+        "quantity": 1,
+        "rate": 1775,
+        "discount": 0,
+        "totalPrice": 1775
+      },
+      {
+        "name": "DK2.5 Dabang Kati 2.5\" BAG",
+        "quantity": 1,
+        "rate": 1775,
+        "discount": 0,
+        "totalPrice": 1775
+      },
+      {
+        "name": "Bhara Loading",
+        "quantity": 30,
+        "rate": 1,
+        "discount": 0,
+        "totalPrice": 30
+      },
+      {
+        "name": "Solvent PVC 50ML",
+        "quantity": 1,
+        "rate": 610,
+        "discount": 0,
+        "totalPrice": 122
+      },
+      {
+        "name": "Solvent PVC 100ML",
+        "quantity": 1,
+        "rate": 1100,
+        "discount": 0,
+        "totalPrice": 220
+      },
+      {
+        "name": "Solvent PVC 15ML",
+        "quantity": 1,
+        "rate": 309,
+        "discount": 0,
+        "totalPrice": 309
+      },
+      {
+        "name": "Solvent UPVC 100ML PC",
+        "quantity": 3,
+        "rate": 98,
+        "discount": 0,
+        "totalPrice": 294
+      }
+    ],
+    "scannedAt": "2026-05-27T05:07:38.462Z",
+    "fingerprint": "shahuhardwarenarsanda_2026-05-14_6616.55",
+    "isDuplicate": false,
+    "imagePath": "/api/bills/image/bill_1779858458462_ltuu",
+    "updatedAt": "2026-05-27T05:08:12.283Z"
+  },
+  {
+    "id": "bill_1779868856476_n91u",
+    "merchant": "Harivanshji Bariyarpur",
+    "date": "2026-04-28",
+    "totalAmount": 18336.4,
+    "currency": "₹",
+    "tax": 0,
+    "description": "Purchase of various construction, hardware, and plumbing supplies including premium welded rings, bolts, handles, zinc washers, thinners, and grinding wheels.",
+    "items": [
+      {
+        "name": "Premium Welded Ring 3x12 (20 Pieces)",
+        "quantity": 2,
+        "rate": 480,
+        "discount": 0,
+        "totalPrice": 960
+      },
+      {
+        "name": "Premium Welded Ring 4x14 (10 Pieces)",
+        "quantity": 2,
+        "rate": 273,
+        "discount": 0,
+        "totalPrice": 546
+      },
+      {
+        "name": "Fox T-Bolt Stainless Steel 6 inch (Packet)",
+        "quantity": 2,
+        "rate": 333,
+        "discount": 0,
+        "totalPrice": 666
+      },
+      {
+        "name": "RRC Muthia 10G 271 Apple (12 Pieces)",
+        "quantity": 2,
+        "rate": 360,
+        "discount": 0,
+        "totalPrice": 720
+      },
+      {
+        "name": "RRC Muthia Stainless Steel 4 inch (Packet)",
+        "quantity": 1,
+        "rate": 195,
+        "discount": 0,
+        "totalPrice": 195
+      },
+      {
+        "name": "Flyjack Stainless Steel Handle 16mm 8 inch (6 Pieces)",
+        "quantity": 1,
+        "rate": 900,
+        "discount": 0,
+        "totalPrice": 900
+      },
+      {
+        "name": "Albs14 Aldrops Stainless Steel 14mm 8 inch",
+        "quantity": 1,
+        "rate": 570,
+        "discount": 0,
+        "totalPrice": 570
+      },
+      {
+        "name": "Handle Bolt Chrome 1.5 inch (Packet)",
+        "quantity": 1,
+        "rate": 183,
+        "discount": 0,
+        "totalPrice": 183
+      },
+      {
+        "name": "SKB3 Beeta Stainless Steel Kabja 3 inch (Packet)",
+        "quantity": 2,
+        "rate": 257,
+        "discount": 0,
+        "totalPrice": 514
+      },
+      {
+        "name": "SKB4 Beeta Stainless Steel Kabja 4 inch (Packet)",
+        "quantity": 2,
+        "rate": 225,
+        "discount": 0,
+        "totalPrice": 450
+      },
+      {
+        "name": "Boz2 Zinc 2 Sut 1.5 inch (KG)",
+        "quantity": 2,
+        "rate": 128,
+        "discount": 0,
+        "totalPrice": 256
+      },
+      {
+        "name": "Waz3 Zinc Washer 3 Sut (KG)",
+        "quantity": 2,
+        "rate": 115,
+        "discount": 0,
+        "totalPrice": 230
+      },
+      {
+        "name": "Waz2 S-Washer Zinc 2 Sut (KG)",
+        "quantity": 1,
+        "rate": 120,
+        "discount": 0,
+        "totalPrice": 120
+      },
+      {
+        "name": "ISI Elbow 1.5 Medium (Piece)",
+        "quantity": 5,
+        "rate": 74,
+        "discount": 0,
+        "totalPrice": 370
+      },
+      {
+        "name": "ISI Tee 1.5x1 400g (Piece)",
+        "quantity": 5,
+        "rate": 78,
+        "discount": 0,
+        "totalPrice": 390
+      },
+      {
+        "name": "Feviquick 500mg (84 Pieces)",
+        "quantity": 1,
+        "rate": 344,
+        "discount": 0,
+        "totalPrice": 344
+      },
+      {
+        "name": "SJB Siingr Jali Big Boss (12 Pieces)",
+        "quantity": 1,
+        "rate": 240,
+        "discount": 0,
+        "totalPrice": 240
+      },
+      {
+        "name": "WPB Siingr Welding Plate (Dozen)",
+        "quantity": 1,
+        "rate": 316,
+        "discount": 0,
+        "totalPrice": 316
+      },
+      {
+        "name": "Gaarden Colour 3/4 (KG)",
+        "quantity": 24.52,
+        "rate": 105,
+        "discount": 0,
+        "totalPrice": 2574.6
+      },
+      {
+        "name": "DK Dabang Karni No. 2 (Dozen)",
+        "quantity": 1,
+        "rate": 650,
+        "discount": 0,
+        "totalPrice": 325
+      },
+      {
+        "name": "DK Dabang Karni No. 3 (Dozen)",
+        "quantity": 1,
+        "rate": 640,
+        "discount": 0,
+        "totalPrice": 320
+      },
+      {
+        "name": "Rhino Grinding Wheel",
+        "quantity": 10,
+        "rate": 25,
+        "discount": 0,
+        "totalPrice": 250
+      },
+      {
+        "name": "Manish 21 inch (6 Pieces)",
+        "quantity": 5,
+        "rate": 104,
+        "discount": 0,
+        "totalPrice": 520
+      },
+      {
+        "name": "Manish 35mm (5 Pieces)",
+        "quantity": 3,
+        "rate": 151,
+        "discount": 0,
+        "totalPrice": 453
+      },
+      {
+        "name": "Jorai Dhaga Polyester (Packet)",
+        "quantity": 2,
+        "rate": 55,
+        "discount": 0,
+        "totalPrice": 110
+      },
+      {
+        "name": "Plungers Kala 700g (Dozen)",
+        "quantity": 1,
+        "rate": 900,
+        "discount": 0,
+        "totalPrice": 900
+      },
+      {
+        "name": "Piston Rod Loose Kala (Dozen)",
+        "quantity": 1,
+        "rate": 435,
+        "discount": 0,
+        "totalPrice": 435
+      },
+      {
+        "name": "Kokai 3/4 inch 2.5kg (Packet)",
+        "quantity": 1,
+        "rate": 350,
+        "discount": 0,
+        "totalPrice": 350
+      },
+      {
+        "name": "Carriage Bolt Zinc 3 Sut 1.25 inch",
+        "quantity": 2,
+        "rate": 130,
+        "discount": 0,
+        "totalPrice": 260
+      },
+      {
+        "name": "HCD2 Cover 2kg Dabang (Piece)",
+        "quantity": 5,
+        "rate": 200,
+        "discount": 0,
+        "totalPrice": 1000
+      },
+      {
+        "name": "Pipe Kalampu 1.5 inch Loose (KG)",
+        "quantity": 3.52,
+        "rate": 90,
+        "discount": 0,
+        "totalPrice": 316.8
+      },
+      {
+        "name": "Rinch 12x13 (10 Pieces)",
+        "quantity": 1,
+        "rate": 180,
+        "discount": 0,
+        "totalPrice": 180
+      },
+      {
+        "name": "Thinner (500ml Cut) 220ml (Piece)",
+        "quantity": 10,
+        "rate": 28,
+        "discount": 0,
+        "totalPrice": 280
+      },
+      {
+        "name": "Thinner (200ml Cut) 100ml (Piece)",
+        "quantity": 10,
+        "rate": 17,
+        "discount": 0,
+        "totalPrice": 170
+      },
+      {
+        "name": "Thinner (1L Cut) 400ml (Piece)",
+        "quantity": 6,
+        "rate": 42,
+        "discount": 0,
+        "totalPrice": 252
+      },
+      {
+        "name": "DTT Thinner 800ml",
+        "quantity": 5,
+        "rate": 88,
+        "discount": 0,
+        "totalPrice": 440
+      },
+      {
+        "name": "Raju Dhamaka Washer (Dozen)",
+        "quantity": 2,
+        "rate": 120,
+        "discount": 0,
+        "totalPrice": 240
+      },
+      {
+        "name": "Tinaa PP Plngt Set Dabang (Dozen)",
+        "quantity": 1,
+        "rate": 900,
+        "discount": 0,
+        "totalPrice": 450
+      },
+      {
+        "name": "Bld Blade 1 inch D Crab (Piece)",
+        "quantity": 1,
+        "rate": 320,
+        "discount": 0,
+        "totalPrice": 320
+      },
+      {
+        "name": "Rhino Flap Disc 80 (Piece)",
+        "quantity": 10,
+        "rate": 22,
+        "discount": 0,
+        "totalPrice": 220
+      }
+    ],
+    "scannedAt": "2026-05-27T08:00:56.476Z",
+    "fingerprint": "harivanshjibariyarpur_2026-04-28_18336.40",
+    "isDuplicate": false,
+    "imagePath": "/api/bills/image/bill_1779868856476_n91u"
+  }
+]

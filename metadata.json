@@ -1,0 +1,6 @@
+{
+  "name": "Bill Scanner and Price Tracker",
+  "description": "Upload or scan bills to automatically extract details, organize folders by merchant and date, and spot price trends for individual items across different dates.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
